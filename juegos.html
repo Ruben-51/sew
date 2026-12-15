@@ -1,0 +1,166 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026: Juegos</title>
+
+    <meta name="author" content="Rubén Álvarez" />
+    <meta name="description" content="Documento juegos del proyecto LaVuelta2026" />
+   
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
+
+    <!--Icono del proyecto (favicon)-->
+    <link rel="icon" href="multimedia/favicon.ico" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <script src="js/formulario.js" defer></script>
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1><a href="index.html">LaVuelta2026</a></h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <nav>
+            <a href="index.html" title="Página de inicio">Inicio</a>
+            <a href="ciclista.html" title="Información del ciclista">Ciclista</a>
+            <a href="equipo.html" title="Información del equipo">Equipo</a>
+            <a href="etapa.html" title="Información de la etapa">Etapa</a>
+            <a href="meteorologia.html" title="Previsión meteorológica">Meteorología</a>
+            <a href="clasificaciones.php" title="Clasificaciones de la Vuelta">Clasificaciones</a>
+            <a href="juegos.html" title="Juego de preguntas sobre la etapa" aria-current="page">Juegos</a>
+            <a href="ayuda.html" title="Ayuda sobre el proyecto">Ayuda</a>
+        </nav>
+    </header>
+    <!--Herramientas-->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" /></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+        <a href="php/admin.php" title="Zona de administración"><img src="multimedia/admin.png" alt="icono admin" width="16" height="16" />Admin</a>
+    </div>
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html">Inicio</a></li>
+            <li>Juegos</li>
+        </ol>
+    </nav>
+    <main>
+    <h2>Juegos</h2>
+    <h3>¿Conoces la etapa?</h3>
+    <p>Pon a prueba lo que sabes sobre la etapa 2 de LaVuelta2026. El juego consta de 10 preguntas sobre la información de la etapa: responde a todas y comprueba tus conocimientos.</p>
+
+   <!-- contenido de juegos.html  -->
+    <form>
+        <fieldset>
+            <legend>Etapa 2: Monaco a Manosque</legend>
+
+            <label for="numero-etapa">1. ¿Qué número de etapa es?</label>
+            <input type="number" id="numero-etapa" name="numero-etapa" data-respuesta="2" min="1" max="21" />
+
+            <label for="fecha-etapa">2. ¿En qué fecha se disputa esta etapa?</label>
+            <input type="date" id="fecha-etapa" name="fecha-etapa" data-respuesta="2026-08-23" />
+
+            <label for="salida">3. ¿En qué ciudad se encuentra la salida?</label>
+            <select id="salida" name="salida" data-respuesta="monaco">
+                <option value="">Seleccione una opción</option>
+                <option value="monaco">Mónaco</option>
+                <option value="gruissan-aude">Gruissan-Aude</option>
+                <option value="andorra-la-vella">Andorra La Vella</option>
+                <option value="falset-costa-daurada">Falset-Costa Daurada</option>
+                <option value="alcosebre">Alcosebre</option>
+                <option value="vall-d-alba">Vall D'Alba</option>
+                <option value="pucol">Puçol</option>
+                <option value="la-vila-joiosa-villajoyosa">La Vila Joiosa-Villajoyosa</option>
+                <option value="alcaraz">Alcaraz</option>
+                <option value="cartagena">Cartagena</option>
+                <option value="vera">Vera</option>
+                <option value="almunecar">Almuñécar</option>
+                <option value="jaen">Jaén</option>
+                <option value="palma-del-rio">Palma del Río</option>
+                <option value="cortegana">Cortegana</option>
+                <option value="dos-hermanas">Dos Hermanas</option>
+                <option value="el-puerto-de-santa-maria">El Puerto de Santa María</option>
+                <option value="velez-malaga">Vélez-Málaga</option>
+                <option value="la-calahorra">La Calahorra</option>
+                <option value="carrefour-granada">Carrefour Granada</option>
+            </select>
+
+            <label for="llegada">4. ¿En qué ciudad se encuentra la llegada?</label>
+            <select id="llegada" name="llegada" data-respuesta="manosque">
+                <option value="">Seleccione una opción</option>
+                <option value="monaco">Mónaco</option>
+                <option value="manosque">Manosque</option>
+                <option value="font-romeu">Font Romeu</option>
+                <option value="andorra-la-vella">Andorra La Vella</option>
+                <option value="roquetes-terres-de-l-ebre">Roquetes-Terres de L'Ebre</option>
+                <option value="castello">Castelló</option>
+                <option value="aramon-valdelinares">Aramón Valdelinares</option>
+                <option value="xeraco">Xeraco</option>
+                <option value="alto-de-aitana-costa-blanca">Alto de Aitana-Costa Blanca</option>
+                <option value="elche-de-la-sierra">Elche de la Sierra</option>
+                <option value="lorca">Lorca</option>
+                <option value="calar-alto">Calar Alto</option>
+                <option value="loja">Loja</option>
+                <option value="sierra-de-la-pandera">Sierra de la Pandera</option>
+                <option value="cordoba">Córdoba</option>
+                <option value="la-rabida-palos-de-la-frontera">La Rábida-Palos de la Frontera</option>
+                <option value="sevilla">Sevilla</option>
+                <option value="jerez-de-la-frontera">Jerez de la Frontera</option>
+                <option value="penas-blancas-estepona">Peñas Blancas-Estepona</option>
+                <option value="collado-del-alguacil">Collado del Alguacil</option>
+                <option value="granada">Granada</option>
+            </select>
+
+            <fieldset data-respuesta="media-montana">
+                <legend>5. ¿Qué tipo de etapa es?</legend>
+                <label for="tipo-llana"><input type="radio" id="tipo-llana" name="tipo-etapa" value="llana" /> Llana</label>
+                <label for="tipo-media-montana"><input type="radio" id="tipo-media-montana" name="tipo-etapa" value="media-montana" /> Media montaña</label>
+                <label for="tipo-montana"><input type="radio" id="tipo-montana" name="tipo-etapa" value="montana" /> Montaña</label>
+                <label for="tipo-crono-individual"><input type="radio" id="tipo-crono-individual" name="tipo-etapa" value="crono-individual" /> Contrarreloj individual</label>
+                <label for="tipo-crono-equipos"><input type="radio" id="tipo-crono-equipos" name="tipo-etapa" value="crono-equipos" /> Contrarreloj por equipos</label>
+            </fieldset>
+
+            <fieldset data-respuesta="puerto sprint-bonificado">
+                <legend>6. ¿Qué hitos aparecen en esta etapa? (puedes marcar varios)</legend>
+                <label for="hito-puerto"><input type="checkbox" id="hito-puerto" name="hitos" value="puerto" /> Puerto de montaña</label>
+                <label for="hito-puerto-especial"><input type="checkbox" id="hito-puerto-especial" name="hitos" value="puerto-especial" /> Puerto categoría especial</label>
+                <label for="hito-sprint-intermedio"><input type="checkbox" id="hito-sprint-intermedio" name="hitos" value="sprint-intermedio" /> Sprint intermedio</label>
+                <label for="hito-sprint-bonificado"><input type="checkbox" id="hito-sprint-bonificado" name="hitos" value="sprint-bonificado" /> Sprint bonificado</label>
+                <label for="hito-sin-hitos"><input type="checkbox" id="hito-sin-hitos" name="hitos" value="sin-hitos" /> Sin hitos</label>
+            </fieldset>
+
+            <label for="dureza">7. Del 1 al 10, ¿qué dureza le darías a esta etapa?</label>
+            <input type="range" id="dureza" name="dureza" min="1" max="10" />
+
+            <label for="longitud">8. ¿Cuántos kilómetros tiene esta etapa?</label>
+            <input type="number" id="longitud" name="longitud" data-respuesta="214.3" min="0" step="0.1" />
+
+            <label for="desnivel">9. ¿Cuántos metros de desnivel acumula esta etapa?</label>
+            <input type="number" id="desnivel" name="desnivel" data-respuesta="3020" min="0" />
+
+            <label for="descripcion">10. Describe brevemente cómo crees que será el desarrollo de esta etapa:</label>
+            <textarea id="descripcion" name="descripcion" rows="5" cols="40"></textarea>
+
+            <label for="nombre-participante">Tu nombre:</label>
+            <input type="text" id="nombre-participante" name="nombre-participante" />
+
+            <button type="submit">Enviar respuestas</button>
+        </fieldset>
+    </form>
+    </main>
+
+    <footer>
+        <p>Rubén Álvarez Campa</p>
+        <address>
+            <a href="mailto:UO307756@uniovi.es">UO307756@uniovi.es</a>
+        </address>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,324 @@
+/* ***************************************/
+/*           LaVuelta2026                */
+/*          Estilos layout               */
+/* ***************************************/
+/*    DATOS ESTUDIANTE                   */
+/* --------------------------------------*/
+/*  Nombre y Apellidos: Rubén Álvarez Campa */
+/*  Correo electrónico (uniovi): UO307756@uniovi.es */
+/*  Grupo de laboratorio: L8            */
+/* ***************************************/
+
+/* ==================== Ejercicio 3: datos personales (Flexbox) ==================== */
+
+/* Contenedor flexible: la única sección que contiene un <picture>
+   Especificidad: 002 */
+section:has(picture) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+/* El título ocupa la primera fila completa
+   Especificidad: 003 */
+section:has(picture) > h3 {
+    flex-basis: 100%;
+}
+
+/* La fotografía va primero, a la izquierda
+   Especificidad: 003 */
+section:has(picture) > picture {
+    order: 1;
+}
+
+/* La lista va segunda, a la derecha, sin viñetas
+   Especificidad: 003 */
+section:has(picture) > ul {
+    order: 2;
+    list-style: none;
+}
+
+/* ==================== Ejercicio 4: multimedia (Flexbox) ==================== */
+
+/* Sección que contiene el vídeo: elementos en columna, alineados al inicio
+   Especificidad: 002 */
+section:has(video) {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* ==================== Ejercicio 5: alineación de corredores (Grid) ==================== */
+
+/* Sección con varios <article>: cuadrícula de 4 columnas iguales, contenido centrado y separación de 1em
+   Especificidad: 002 */
+section:has(article) {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-items: center;
+    align-items: center;
+    gap: 1em;
+}
+
+/* El título ocupa la primera fila completa (de la línea 1 a la última)
+   Especificidad: 003 */
+section:has(article) > h3 {
+    grid-column: 1 / -1;
+}
+
+/* ==================== Ejercicio 6: estructura general (Grid Areas) ==================== */
+
+/* Contenedor de la página: 100% del alto, sin márgenes y 5 áreas
+   (P11 Ejercicio 1 Tarea 4: el área "buscador" pasa a llamarse "herramientas")
+   Especificidad: 001 */
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    grid-template-areas:
+        "cabecera"
+        "herramientas"
+        "migas"
+        "contenido"
+        "pie";
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto auto 1fr auto;
+}
+
+/* Cabecera: área "cabecera" y, además (ejercicio 7), contenedor flexible
+   con el título a un extremo y el menú en el otro
+   Especificidad: 001 */
+header {
+    grid-area: cabecera;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5em 1em;
+}
+
+/* P11 Ejercicio 1 Tarea 4: herramientas (Buscador + Admin) en su área,
+   en fila (Flexbox) y a la derecha, donde antes estaba el buscador
+   Especificidad: 012 */
+div:has(search) {
+    grid-area: herramientas;
+    display: flex;
+    align-items: center;
+    justify-self: end;
+    gap: 1em;
+    margin: 0.5em 1em 0.5em 0;
+}
+
+/* P9 Ejercicio 4.4: buscador con borde (la posición ahora la lleva su div)
+   Especificidad: 001 */
+search {
+    padding: 0.25em 0.5em;
+    /* --color-principal está definido en estilo.css, que se enlaza en todos los documentos */
+    border: 0.1em solid var(--color-principal);
+}
+
+/* Migas de pan: el nav que va justo después de las herramientas
+   Especificidad: 013 */
+div:has(search) + nav {
+    grid-area: migas;
+}
+
+/* Especificidad: 001 */
+main {
+    grid-area: contenido;
+    padding: 0 1em;
+}
+
+/* Pie: área "pie" y, además (ejercicio 7), contenedor flexible en columna y centrado
+   Especificidad: 001 */
+footer {
+    grid-area: pie;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5em 1em;
+}
+
+/* ==================== Ejercicio 7: ajustes de cabecera y pie ==================== */
+
+/* Especificidad: 002 */
+header h1 {
+    margin: 0;
+}
+
+/* P9 Ejercicio 3.2: el botón del menú no se ve en escritorio
+   Especificidad: 002 */
+header > button {
+    display: none;
+}
+
+/* Espacio alrededor de cada opción del menú
+   Especificidad: 003 */
+header nav a {
+    padding: 0.25em 0.5em;
+}
+
+/* Especificidad: 002, 002 */
+footer p, footer address {
+    margin: 0.25em 0;
+}
+
+/* ==================== Ejercicio 10: formulario (Flexbox) ==================== */
+
+/* El formulario se adapta al contenido sin pasarse del ancho de la pantalla
+   Especificidad: 001 */
+form {
+    width: fit-content;
+    max-width: 100%;
+}
+
+/* Cada fieldset es una columna: la pregunta arriba y la respuesta debajo
+   Especificidad: 002 */
+form fieldset {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5em;
+    min-width: 0;
+}
+
+/* Los grupos de respuesta múltiple no llevan borde
+   Especificidad: 003 */
+form > fieldset > fieldset {
+    border: none;
+}
+
+/* El botón queda centrado y con el ancho de su contenido
+   Especificidad: 002 */
+form button {
+    align-self: center;
+}
+
+/* La caja de texto no se sale de la pantalla
+   Especificidad: 002 */
+form textarea {
+    max-width: 100%;
+}
+
+/* ==================== P10: mapa dinámico ==================== */
+
+/* P10 Ejercicio 5.7: el div del mapa dinámico necesita una altura para que se vea
+   Especificidad: 003 */
+main > section > div {
+    height: 25em;
+}
+
+/* ==================== Ejercicio 9: adaptabilidad ==================== */
+
+/* Tabletas: ancho igual o inferior a 1024 px */
+@media (max-width: 1024px) {
+    /* Migas de pan ocultas
+       Especificidad: 013 */
+    div:has(search) + nav {
+        display: none;
+    }
+
+    /* Cuadrícula de corredores: 2 columnas por 4 filas
+       Especificidad: 002 */
+    section:has(article) {
+        grid-template-columns: repeat(2, 1fr); /*ADVERTENCIA: redefinición de la propiedad con valor original repeat(4, 1fr) */
+    }
+
+    /* Cabecera y herramientas en columna (P11: mismo comportamiento que header)
+       Especificidad: 001, 012 */
+    header, div:has(search) {
+        flex-direction: column; /*ADVERTENCIA: redefinición de la propiedad con valor original row */
+        align-items: stretch; /*ADVERTENCIA: redefinición de la propiedad con valor original center */
+    }
+
+    /* P9 Ejercicio 3.2: el botón del menú se ve en tabletas
+       Especificidad: 002 */
+    header > button {
+        display: block; /*ADVERTENCIA: redefinición de la propiedad con valor original none */
+        margin-bottom: 0.5em;
+    }
+
+    /* P9 Ejercicio 3.3: menú cerrado (oculto) hasta que se pulse el botón
+       Especificidad: 002 */
+    header nav {
+        display: none;
+    }
+
+    /* P9 Ejercicio 3.4: menú abierto, en columna y con espacio entre opciones
+       Especificidad: 011 */
+    nav.abierto {
+        display: flex; /*ADVERTENCIA: redefinición de la propiedad con valor original none */
+        flex-direction: column;
+        align-items: center;
+        gap: 0.75em;
+    }
+}
+
+/* Móviles: ancho igual o inferior a 768 px */
+@media (max-width: 768px) {
+    /* Cuadrícula de corredores: 1 columna por 8 filas
+       Especificidad: 002 */
+    section:has(article) {
+        grid-template-columns: 1fr; /*ADVERTENCIA: redefinición de la propiedad con valor original repeat(2, 1fr) */
+    }
+
+    /* Cabecera y herramientas en columna (P11: mismo comportamiento que header)
+       Especificidad: 001, 012 */
+    header, div:has(search) {
+        flex-direction: column; /*ADVERTENCIA: redefinición de la propiedad con valor original row (se repite en ambas media queries como pide el enunciado) */
+        align-items: stretch; /*ADVERTENCIA: redefinición de la propiedad con valor original center (se repite en ambas media queries como pide el enunciado) */
+    }
+
+    /* P9 Ejercicio 3.2: el botón del menú se ve en móviles
+       Especificidad: 002 */
+    header > button {
+        display: block; /*ADVERTENCIA: redefinición de la propiedad con valor original none */
+        margin-bottom: 0.25em; /*ADVERTENCIA: redefinición de la propiedad con valor original 0.5em */
+    }
+
+    /* P9 Ejercicio 3.3: menú cerrado (oculto) hasta que se pulse el botón
+       Especificidad: 002 */
+    header nav {
+        display: none; /*ADVERTENCIA: redefinición de la propiedad con valor original none (se repite en ambas media queries como pide el enunciado) */
+    }
+
+    /* P9 Ejercicio 3.4: menú abierto, en columna y con más espacio para pulsar con el dedo
+       Especificidad: 011 */
+    nav.abierto {
+        display: flex; /*ADVERTENCIA: redefinición de la propiedad con valor original none */
+        flex-direction: column;
+        align-items: center;
+        gap: 1em; /*ADVERTENCIA: redefinición de la propiedad con valor original 0.75em */
+    }
+
+    /* P10 Ejercicio 1.8: el carrusel de fotografías ocupa todo el ancho de la pantalla
+       Especificidad: 003 */
+    article h2 + img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* P10: el resto de imágenes del contenido (multimedia, altimetría) no pasan del ancho de la pantalla
+       Especificidad: 002 */
+    main img {
+        max-width: 100%;
+    }
+
+    /* P10 Ejercicio 5.8: el mapa dinámico ocupa todo el ancho y es algo más bajo
+       Especificidad: 003 */
+    main > section > div {
+        width: 100%;
+        height: 20em; /*ADVERTENCIA: redefinición de la propiedad con valor original 25em */
+    }
+
+    /* Vídeo y audio no pasan del ancho de la pantalla
+       Especificidad: 001, 001 */
+    video, audio {
+        max-width: 100%;
+    }
+
+    /* Especificidad: 001 */
+    video {
+        height: auto;
+    }
+}

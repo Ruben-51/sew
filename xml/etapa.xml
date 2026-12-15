@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE etapa SYSTEM "etapa.dtd">
+<etapa>
+    <nombreEtapa> Monaco a Manosque</nombreEtapa>
+    <numeroEtapa>2</numeroEtapa>
+    <fecha>23/08/2026</fecha>
+    <!-- En el libro aparecen 202.1km-->
+    <longitudEtapa unidad="km"> 214.3</longitudEtapa>
+    <tiempoGanador>04:47:47</tiempoGanador>
+    <velocidadMediaGanador unidad="km/h">42.14</velocidadMediaGanador>
+    <desnivel unidad="m">3020</desnivel>
+    
+
+    <tipoEtapa>Media montaña</tipoEtapa>
+    
+    <salida>
+        <ciudad>Monaco</ciudad>
+        <coordenadas>
+            <latitud unidad="grados">43.732417</latitud>
+            <longitud unidad="grados">7.422750</longitud>
+            <altitud unidad="m">22</altitud>
+        </coordenadas>
+    </salida>
+
+    <llegada>
+        <ciudad>Manosque</ciudad>
+        <coordenadas>
+            <latitud unidad="grados">43.839694</latitud>
+            <longitud unidad="grados">5.779167</longitud>
+            <altitud unidad="m">416</altitud>
+        </coordenadas>
+    </llegada>
+
+    
+    <referencias>
+        <!--Libro interactivo dado en clase-->
+        <referencia>libro-de-ruta-interactivo-lv26.pdf</referencia>
+        <!--Web de la que salió la foto1.jpg-->
+        <referencia>https://www.as.com</referencia>
+        <!--Web de la que salió la foto2.jpg-->
+        <referencia>https://www.marca.com</referencia>
+        <!--Web de la que salió la foto3.jpg-->
+        <referencia>https://www.gettyimages.es/</referencia>
+        <!--Web oficial de la vuelta-->
+        <referencia>https://www.lavuelta.es/es/</referencia>
+        <!-- Web de la que salieron los vídeos-->
+        <referencia>https://www.dailymotion.com/</referencia>
+        <!-- Web de la que salió el podcast-->
+        <referencia>https://www.ivoox.com/</referencia>
+    </referencias>
+
+    <fotografias>
+        <fotografia>foto1.jpg</fotografia>
+        <fotografia>foto2.jpg</fotografia>
+        <fotografia>foto3.jpg</fotografia>
+    </fotografias>
+
+    
+    <videos>
+        <video>video1.mp4</video>
+        <video>video2.mp4</video>
+        <video>video3.mp4</video>
+    </videos>
+
+    <podcasts>
+        <podcast>podcast.mp3</podcast>
+    </podcasts>
+
+    <hitos>
+        <hito tipo="puerto" categoria="3" bonificado="no">
+            <nombre>Alto Châteaneuf-Grasse</nombre>
+            <distancia unidad="km">32.3</distancia>
+            <coordenadas>
+                <latitud unidad="grados">43.6658</latitud>
+                <longitud unidad="grados">6.9792</longitud>
+                <altitud unidad="m">407</altitud>
+            </coordenadas>
+        </hito>
+        <hito tipo="puerto" categoria="3" bonificado="no">
+            <nombre>Col de Saint Andrieu</nombre>
+            <distancia unidad="km">92.4</distancia>
+            <coordenadas>
+                <latitud unidad="grados">43.581409</latitud>
+                <longitud unidad="grados">6.641118</longitud>
+                <altitud unidad="m">280</altitud>
+            </coordenadas>
+        </hito>
+        <hito tipo="sprint" bonificado="si">
+            <nombre>Gréoux-les-Bains</nombre>
+            <distancia unidad="km">166.2</distancia>
+            <coordenadas>
+                <latitud unidad="grados">43.7570</latitud>
+                <longitud unidad="grados">5.8858</longitud>
+                <altitud unidad="m">328</altitud>
+            </coordenadas>
+        </hito>
+
+    </hitos>
+
+    
+    <puntosAnonimos>
+        <punto>
+            <distancia unidad="km">3.04</distancia>
+            <coordenadas>
+                <latitud unidad="grados">43.741602</latitud>
+                <longitud unidad="grados">7.426873</longitud>
+                <altitud unidad="m">60</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">6.21</distancia>
+            <coordenadas>
+                <latitud unidad="grados">43.724101</latitud>
+                <longitud unidad="grados">7.405334</longitud>
+                <altitud unidad="m">123</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">11.15</distancia>
+            <coordenadas>
+                <latitud unidad="grados">43.731224</latitud>
+                <longitud unidad="grados">7.364170</longitud>
+                <altitud unidad="m">355</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">22.00</distancia>
+            <coordenadas>
+                <latitud unidad="grados">43.708255</latitud>
+                <longitud unidad="grados">7.269372</longitud>
+                <altitud unidad="m">15</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">27.88</distancia>
+            <coordenadas>
+                <latitud unidad="grados">43.671843</latitud>
+                <longitud unidad="grados">7.218894</longitud>
+                <altitud unidad="m">6</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">36.10</distancia>
+            <coordenadas>
+                <latitud unidad="grados">43.647069</latitud>
+                <longitud unidad="grados">7.136907</longitud>
+                <altitud unidad="m">8</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">55.07</distancia>
+            <coordenadas>
+                <latitud unidad="grados">43.681829</latitud>
+                <longitud unidad="grados">6.955714</longitud>
+                <altitud unidad="m">390</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">62.00</distancia>
+            <coordenadas>
+                <latitud unidad="grados">43.640805</latitud>
+                <longitud unidad="grados">6.910048</longitud>
+                <altitud unidad="m">228</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">71.52</distancia>
+            <coordenadas>
+                <latitud unidad="grados">43.628224</latitud>
+                <longitud unidad="grados">6.817896</longitud>
+                <altitud unidad="m">106</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">76.29</distancia>
+            <coordenadas>
+                <latitud unidad="grados">43.596566</latitud>
+                <longitud unidad="grados">6.796736</longitud>
+                <altitud unidad="m">250</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">83.00</distancia>
+            <coordenadas>
+                <latitud unidad="grados">43.609754</latitud>
+                <longitud unidad="grados">6.718071</longitud>
+                <altitud unidad="m">210</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">89.45</distancia>
+            <coordenadas>
+                <latitud unidad="grados">43.583556</latitud>
+                <longitud unidad="grados">6.668559</longitud>
+                <altitud unidad="m">274</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">104.32</distancia>
+            <coordenadas>
+                <latitud unidad="grados">43.572735</latitud>
+                <longitud unidad="grados">6.530257</longitud>
+                <altitud unidad="m">305</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">117.48</distancia>
+            <coordenadas>
+                <latitud unidad="grados">43.602631</latitud>
+                <longitud unidad="grados">6.446560</longitud>
+                <altitud unidad="m">558</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">122.93</distancia>
+            <coordenadas>
+                <latitud unidad="grados">43.612994</latitud>
+                <longitud unidad="grados">6.391846</longitud>
+                <altitud unidad="m">547</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">133.48</distancia>
+            <coordenadas>
+                <latitud unidad="grados">43.593216</latitud>
+                <longitud unidad="grados">6.292817</longitud>
+                <altitud unidad="m">594</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">147.65</distancia>
+            <coordenadas>
+                <latitud unidad="grados">43.651239</latitud>
+                <longitud unidad="grados">6.171197</longitud>
+                <altitud unidad="m">500</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">157.43</distancia>
+            <coordenadas>
+                <latitud unidad="grados">43.645998</latitud>
+                <longitud unidad="grados">6.066972</longitud>
+                <altitud unidad="m">459</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">167.21</distancia>
+            <coordenadas>
+                <latitud unidad="grados">43.717855</latitud>
+                <longitud unidad="grados">6.032715</longitud>
+                <altitud unidad="m">524</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">174.32</distancia>
+            <coordenadas>
+                <latitud unidad="grados">43.737414</latitud>
+                <longitud unidad="grados">5.969880</longitud>
+                <altitud unidad="m">374</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">178.82</distancia>
+            <coordenadas>
+                <latitud unidad="grados">43.762037</latitud>
+                <longitud unidad="grados">5.966729</longitud>
+                <altitud unidad="m">444</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">187.17</distancia>
+            <coordenadas>
+                <latitud unidad="grados">43.758030</latitud>
+                <longitud unidad="grados">5.887834</longitud>
+                <altitud unidad="m">329</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">200.00</distancia>
+            <coordenadas>
+                <latitud unidad="grados">43.836133</latitud>
+                <longitud unidad="grados">5.984795</longitud>
+                <altitud unidad="m">539</altitud>
+            </coordenadas>
+        </punto>
+        <punto>
+            <distancia unidad="km">213.91</distancia>
+            <coordenadas>
+                <latitud unidad="grados">43.797369</latitud>
+                <longitud unidad="grados">5.846046</longitud>
+                <altitud unidad="m">325</altitud>
+            </coordenadas>
+        </punto>
+    </puntosAnonimos>
+
+        
+    <clasificacionEtapa>
+        <ciclista puesto="1">
+            <nombre>J. Brennan</nombre>
+            <equipo>Team Visma | Lease a Bike</equipo>
+            <tiempo>04:47:47</tiempo>
+        </ciclista>
+
+        <ciclista puesto="2">
+            <nombre>P. Miquel Delgado</nombre>
+            <equipo>Bahrain Victorious</equipo>
+            <tiempo>04:47:47</tiempo>
+            <diferencia>00:00:00</diferencia>
+        </ciclista>
+
+        <ciclista puesto="3">
+            <nombre>T. Pogacar</nombre>
+            <equipo>UAE Team Emirates XRG</equipo>
+            <tiempo>04:47:47</tiempo>
+            <diferencia>00:00:00</diferencia>
+        </ciclista>
+    </clasificacionEtapa>
+
+    
+    <clasificacionGeneral>
+        <ciclista puesto="1">
+            <nombre>T. Pogacar</nombre>
+            <equipo>UAE Team Emirates XRG</equipo>
+            <tiempo>04:58:40</tiempo>
+        </ciclista>
+
+        <ciclista puesto="2">
+            <nombre>W. Van Aert</nombre>
+            <equipo>Team Visma | Lease a Bike</equipo>
+            <tiempo>04:58:49</tiempo>
+            <diferencia>00:00:09</diferencia>
+        </ciclista>
+
+        <ciclista puesto="3">
+            <nombre>J. Brennan</nombre>
+            <equipo>Team Visma | Lease a Bike</equipo>
+            <tiempo>04:58:50</tiempo>
+            <diferencia>00:00:10</diferencia>
+        </ciclista>
+    </clasificacionGeneral>
+
+    
+    <clasificacionEquipos>
+        <equipoClasificado puesto="1">
+            <nombre>UAE Team Emirates XRG</nombre>
+            <tiempo>14:56:40</tiempo>
+        </equipoClasificado>
+
+        <equipoClasificado puesto="2">
+            <nombre>Team Visma | Lease a Bike</nombre>
+            <tiempo>14:56:43</tiempo>
+            <diferencia>00:00:03</diferencia>
+        </equipoClasificado>
+
+        <equipoClasificado puesto="3">
+            <nombre>Netcompany INEOS Cycling Team</nombre>
+            <tiempo>14:57:03</tiempo>
+            <diferencia>00:00:23</diferencia>
+        </equipoClasificado>
+    </clasificacionEquipos>
+
+
+</etapa>

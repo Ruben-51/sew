@@ -1,0 +1,149 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026:Ciclista</title>
+
+    <meta name="author" content="Rubén Álvarez" />
+    <meta name="description" content="Documento ciclista del proyecto LaVuelta2026" />
+    
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
+
+    <!--Icono del proyecto (favicon)-->
+    <link rel="icon" href="multimedia/favicon.ico" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1><a href="index.html">LaVuelta2026</a></h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <nav>
+            <a href="index.html" title="Página de inicio">Inicio</a>
+            <a href="ciclista.html" title="Información del ciclista" aria-current="page">Ciclista</a>
+            <a href="equipo.html" title="Información del equipo">Equipo</a>
+            <a href="etapa.html" title="Información de la etapa">Etapa</a>
+            <a href="meteorologia.html" title="Previsión meteorológica">Meteorología</a>
+            <a href="clasificaciones.php" title="Clasificaciones de la Vuelta">Clasificaciones</a>
+            <a href="juegos.html" title="Juego de preguntas sobre la etapa">Juegos</a>
+            <a href="ayuda.html" title="Ayuda sobre el proyecto">Ayuda</a>
+        </nav>
+    </header>
+    <!--Herramientas-->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" /></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+        <a href="php/admin.php" title="Zona de administración"><img src="multimedia/admin.png" alt="icono admin" width="16" height="16" />Admin</a>
+    </div>
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html">Inicio</a></li>
+            <li>Ciclista</li>
+        </ol>
+    </nav>
+    <main>
+        <h2>Andreas Kron</h2>
+
+        <!-- contenido de ciclista.html  -->
+        <section>
+            <h3>Datos personales</h3>
+            <ul>
+                <li>Andreas Lorentz Kron</li>
+                <li>01/06/1998</li>
+                <li>Dinamarca</li>
+                <li>UNO-X MOBILITY</li>
+                <li>Dorsal: 135</li>
+            </ul>
+            <picture>
+                <source srcset="multimedia/ciclista-movil.png" media="(max-width: 768px)" width="133" height="201" /> 
+                <source srcset="multimedia/ciclista-tablet.png" media="(max-width: 1024px)" width="267" height="404" /> 
+                <img src="multimedia/andreas-kron.png" alt="Fotografía del ciclista Andreas Kron" width="400" height="606" />
+            </picture>
+        </section>
+        <section>
+            <h3>Datos equipos</h3>
+            <ol>
+                <li>UNO-X MOBILITY (2025-2026)</li>
+                <li>Lotto-Soudal (2021-2024)</li>
+                <li>Riwal Platform (2017-2020)</li>
+            </ol>
+        </section>
+        <section>
+            <h3>Temporada 2025</h3>
+            <table>
+                <caption>Resultados de Andreas Kron en la temporada 2025</caption>
+                <thead>
+                    <tr>
+                        <th id="dato" scope="col">Nombre del Dato</th>
+                        <th id="resultado" scope="col">Resultado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th id="carreras" scope="row">Carreras disputadas</th>
+                        <td headers="carreras resultado">6</td>
+                    </tr>
+                    <tr>
+                        <th id="mejor" scope="row">Mejor puesto en etapa</th>
+                        <td headers="mejor resultado">5</td>
+                    </tr>
+                    <tr>
+                        <th id="general" scope="row">Clasificación general Türkiye</th>
+                        <td headers="general resultado">28</td>
+                    </tr>
+                    <tr>
+                        <th id="puntos" scope="row">Clasificación por puntos Türkiye</th>
+                        <td headers="puntos resultado">19</td>
+                    </tr>
+                    <tr>
+                        <th id="dinamarca" scope="row">Campeonato de Dinamarca en Ruta</th>
+                        <td headers="dinamarca resultado">14</td>
+                    </tr>
+                    <tr>
+                        <th id="victorias" scope="row">Victorias de etapa</th>
+                        <td headers="victorias resultado">0</td>
+                    </tr>
+                    <tr>
+                        <th id="podios" scope="row">Podios</th>
+                        <td headers="podios resultado">0</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section>
+            <h3>Multimedia</h3>
+
+            <p>
+                Equipo <a href="http://lavuelta.es/es/equipo/UXM/uno-x-mobility">UNO-X MOBILITY</a>
+                en la Vuelta Ciclista a España 2026.
+            </p>
+
+            <video controls width="400" poster="multimedia/poster-equipo.png">
+                <source src="multimedia/equipo.mp4" type="video/mp4" />
+                <source src="multimedia/equipo.webm" type="video/webm" />
+            </video>
+
+            <audio controls>
+                <source src="multimedia/equipo.mp3" type="audio/mpeg" />
+                <source src="multimedia/equipo.wav" type="audio/wav" />
+            </audio>
+        </section>
+    </main>
+
+    <footer>
+        <p>Rubén Álvarez Campa</p>
+        <address>
+            <a href="mailto:UO307756@uniovi.es">UO307756@uniovi.es</a>
+        </address>
+    </footer>
+</body>
+</html>

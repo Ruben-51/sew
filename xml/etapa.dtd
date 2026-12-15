@@ -1,0 +1,129 @@
+<!ELEMENT etapa (
+    nombreEtapa,
+    numeroEtapa,
+    fecha,
+    longitudEtapa,
+    tiempoGanador,
+    velocidadMediaGanador,
+    desnivel,
+    tipoEtapa,
+    salida,
+    llegada,
+    referencias,
+    fotografias,
+    videos,
+    podcasts,
+    hitos,
+    puntosAnonimos?,
+    clasificacionEtapa,
+    clasificacionGeneral,
+    clasificacionEquipos
+)>
+
+<!ELEMENT nombreEtapa (#PCDATA)>
+<!ELEMENT numeroEtapa (#PCDATA)>
+<!ELEMENT fecha (#PCDATA)>
+<!ELEMENT tiempoGanador (#PCDATA)>
+<!ELEMENT tipoEtapa (#PCDATA)>
+
+<!ELEMENT longitudEtapa (#PCDATA)>
+<!ATTLIST longitudEtapa unidad CDATA #REQUIRED>
+
+<!ELEMENT velocidadMediaGanador (#PCDATA)>
+<!ATTLIST velocidadMediaGanador unidad CDATA #REQUIRED>
+
+<!ELEMENT desnivel (#PCDATA)>
+<!ATTLIST desnivel unidad CDATA #REQUIRED>
+
+
+
+<!ELEMENT salida (ciudad, coordenadas)>
+<!ELEMENT llegada (ciudad, coordenadas)>
+
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT ciudad (#PCDATA)>
+
+<!ELEMENT coordenadas (latitud, longitud, altitud)>
+
+<!ELEMENT latitud (#PCDATA)>
+<!ATTLIST latitud unidad CDATA #REQUIRED>
+
+<!ELEMENT longitud (#PCDATA)>
+<!ATTLIST longitud unidad CDATA #REQUIRED>
+
+<!ELEMENT altitud (#PCDATA)>
+<!ATTLIST altitud unidad CDATA #REQUIRED>
+
+
+
+<!ELEMENT referencias (referencia+)>
+<!ELEMENT referencia (#PCDATA)>
+
+
+
+<!ELEMENT fotografias (fotografia+)>
+<!ELEMENT fotografia (#PCDATA)>
+
+<!ELEMENT videos (video+)>
+<!ELEMENT video (#PCDATA)>
+
+<!ELEMENT podcasts (podcast+)>
+<!ELEMENT podcast (#PCDATA)>
+
+
+
+<!ELEMENT hitos (hito+)>
+
+<!ELEMENT hito (
+    nombre,
+    distancia,
+    coordenadas?
+)>
+
+<!ATTLIST hito
+    tipo CDATA #REQUIRED
+    categoria CDATA #IMPLIED
+    bonificado (si|no) #REQUIRED
+>
+
+<!ELEMENT distancia (#PCDATA)>
+<!ATTLIST distancia unidad CDATA #REQUIRED>
+
+<!ELEMENT puntosAnonimos (punto+)>
+
+<!ELEMENT punto (
+    distancia,
+    coordenadas
+)>
+
+
+<!ELEMENT clasificacionEtapa (ciclista+)>
+<!ELEMENT clasificacionGeneral (ciclista+)>
+
+<!ELEMENT ciclista (
+    nombre,
+    equipo,
+    tiempo,
+    diferencia?
+)>
+
+<!ATTLIST ciclista
+    puesto CDATA #REQUIRED
+>
+
+<!ELEMENT equipo (#PCDATA)>
+<!ELEMENT tiempo (#PCDATA)>
+<!ELEMENT diferencia (#PCDATA)>
+
+
+<!ELEMENT clasificacionEquipos (equipoClasificado+)>
+
+<!ELEMENT equipoClasificado (
+    nombre,
+    tiempo,
+    diferencia?
+)>
+
+<!ATTLIST equipoClasificado
+    puesto CDATA #REQUIRED
+>

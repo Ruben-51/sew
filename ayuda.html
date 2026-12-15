@@ -1,0 +1,102 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026:Ayuda</title>
+
+    <meta name="author" content="Rubén Álvarez" />
+    <meta name="description" content="Documento ayuda del proyecto LaVuelta2026" />
+    
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
+
+    <!--Icono del proyecto (favicon)-->
+    <link rel="icon" href="multimedia/favicon.ico" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1><a href="index.html">LaVuelta2026</a></h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <nav>
+            <a href="index.html" title="Página de inicio">Inicio</a>
+            <a href="ciclista.html" title="Información del ciclista">Ciclista</a>
+            <a href="equipo.html" title="Información del equipo">Equipo</a>
+            <a href="etapa.html" title="Información de la etapa">Etapa</a>
+            <a href="meteorologia.html" title="Previsión meteorológica">Meteorología</a>
+            <a href="clasificaciones.php" title="Clasificaciones de la Vuelta">Clasificaciones</a>
+            <a href="juegos.html" title="Juego de preguntas sobre la etapa">Juegos</a>
+            <a href="ayuda.html" title="Ayuda sobre el proyecto" aria-current="page">Ayuda</a>
+        </nav>
+    </header>
+    <!--Herramientas-->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" /></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+        <a href="php/admin.php" title="Zona de administración"><img src="multimedia/admin.png" alt="icono admin" width="16" height="16" />Admin</a>
+    </div>
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html">Inicio</a></li>
+            <li>Ayuda</li>
+        </ol>
+    </nav>
+    <main>
+        <h2>Ayuda</h2>
+
+        <!-- contenido de ayuda.html  -->
+        <section>
+            <h3>Inicio</h3>
+            <p>Es la página de entrada del proyecto. Desde el menú de la parte superior puedes ir a cualquier apartado, y al final de cada página encontrarás el pie con el nombre del autor y su correo de contacto. En tabletas y móviles el menú está oculto y se abre y se cierra con el botón de la cabecera. Bajo la cabecera hay un buscador: escribe un texto y pulsa la lupa o la tecla Intro para resaltar en amarillo todas sus apariciones en la página, sin que cambie el resto del contenido. En el contenido hay un carrusel con fotografías de La Vuelta obtenidas de Flickr, que cambian solas cada 3 segundos, y debajo una sección de noticias sobre La Vuelta y el equipo Uno-X Mobility obtenidas de TheNewsApi, con su titular, su entradilla y un enlace a la fuente.</p>
+        </section>
+        <section>
+            <h3>Ciclista</h3>
+            <p>Muestra los datos personales de Andreas Kron (equipo UNO-X MOBILITY, dorsal 135), los equipos en los que ha corrido y una tabla con sus resultados de la temporada 2025. La fotografía cambia de tamaño según la pantalla del móvil, la tablet o el ordenador. En el apartado Multimedia hay un enlace al equipo, un vídeo y un audio sobre él.</p>
+        </section>
+        <section>
+            <h3>Equipo</h3>
+            <p>Muestra la información del equipo UNO-X MOBILITY. Una sección generada con JavaScript indica su nombre, su código UCI (UXM), su país (Noruega), su director, su categoría y un enlace a su ficha oficial en la web de La Vuelta. Debajo hay una tarjeta por cada corredor de la alineación, con su nombre completo, un icono, su dorsal, su fecha de nacimiento y su nacionalidad. Los datos se leen con JavaScript del fichero lavuelta.json y las tarjetas aparecen ordenadas por dorsal.</p>
+        </section>
+        <section>
+            <h3>Etapa</h3>
+            <p>Muestra la información de la etapa 2, de Monaco a Manosque. Para verla hay que elegir con el selector de archivos el archivo etapaEsquema.xml, que está en la carpeta xml del proyecto. Entonces el título cambia para mostrar el número, la salida, la meta y la fecha de la etapa, y aparecen sus datos generales y sus referencias, las clasificaciones de la etapa, la general y la general por equipos, las fotografías, los vídeos y el audio, el gráfico de altimetría y un mapa dinámico con el recorrido y un marcador en la salida. El mapa lo genera la biblioteca Leaflet con los puntos del archivo etapa.kml; al ser un servicio externo, su código puede provocar errores de validación HTML y de accesibilidad que no se pueden corregir.</p>
+        </section>
+        <section>
+            <h3>Meteorología</h3>
+            <p>Muestra información de la ciudad de salida de la etapa 2, Mónaco: su país, su gentilicio, su población y las coordenadas de un punto central de la ciudad. Además muestra el tiempo meteorológico de hoy en Mónaco, obtenido de OpenWeatherMap: un icono con el estado del cielo, la temperatura, la sensación térmica, la humedad, la presión atmosférica, la velocidad y la dirección del viento y las horas de salida y puesta del sol. Todo se genera con JavaScript al cargar la página.</p>
+        </section>
+        <section>
+            <h3>Clasificaciones</h3>
+            <p>Muestra las clasificaciones oficiales de La Vuelta 2026 tras la etapa 2, de Monaco a Manosque: la clasificación de la etapa, la clasificación general individual y la clasificación general por equipos, en la que cada equipo suma en cada etapa los tiempos de sus tres mejores corredores. Los datos se leen de una base de datos MySQL con PHP en el servidor, por lo que antes deben haberse cargado desde la zona de administración.</p>
+        </section>
+        <section>
+            <h3>Juegos</h3>
+            <p>Contiene un cuestionario de 10 preguntas sobre la etapa 2, de Monaco a Manosque. Puedes responder con números, fechas, listas desplegables con todas las ciudades de salida y de llegada de La Vuelta, opciones en las que solo se puede marcar una respuesta, casillas en las que se pueden marcar varias, una barra deslizante y un texto libre, y al final escribir tu nombre y enviar las respuestas. Al enviarlas, el juego te muestra debajo del formulario cuántas preguntas has acertado, junto con la dureza y la descripción que has dado a la etapa.</p>
+        </section>
+        <section>
+            <h3>Admin</h3>
+            <p>El enlace Admin, junto al buscador, lleva a la zona privada de administración, protegida con usuario y contraseña. Una vez iniciada la sesión permite crear, borrar y vaciar la base de datos de La Vuelta 2026, cargar en ella las etapas (archivo CSV), los equipos y corredores (archivo JSON) y los abandonos (archivo XML), y obtener de la web oficial de La Vuelta las clasificaciones de todas las etapas hasta la indicada.</p>
+        </section>
+        <section>
+            <h3>Ayuda</h3>
+            <p>Esta página explica para qué sirve cada apartado del menú de LaVuelta2026, de forma que puedas encontrar fácilmente la información que buscas sobre el ciclista, el equipo, la etapa, el tiempo previsto, las clasificaciones o el juego de preguntas.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Rubén Álvarez Campa</p>
+        <address>
+            <a href="mailto:UO307756@uniovi.es">UO307756@uniovi.es</a>
+        </address>
+    </footer>
+</body>
+</html>

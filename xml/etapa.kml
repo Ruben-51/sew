@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name> Monaco a Manosque</name>
+<Style id="rojo"><IconStyle><color>ff0000ff</color></IconStyle></Style>
+<Style id="verde"><IconStyle><color>ff00ff00</color></IconStyle></Style>
+<Style id="azul"><IconStyle><color>ffff0000</color></IconStyle></Style>
+<Style id="amarillo"><IconStyle><color>ff00ffff</color></IconStyle></Style>
+<Placemark>
+<name>Salida: Monaco</name>
+<styleUrl>#rojo</styleUrl>
+<Point>
+<coordinates>7.422750,43.732417,22</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Meta: Manosque</name>
+<styleUrl>#rojo</styleUrl>
+<Point>
+<coordinates>5.779167,43.839694,416</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Alto Châteaneuf-Grasse</name>
+<styleUrl>#verde</styleUrl>
+<Point>
+<coordinates>6.9792,43.6658,407</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Col de Saint Andrieu</name>
+<styleUrl>#verde</styleUrl>
+<Point>
+<coordinates>6.641118,43.581409,280</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Gréoux-les-Bains</name>
+<styleUrl>#azul</styleUrl>
+<Point>
+<coordinates>5.8858,43.7570,328</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto 1</name>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>7.426873,43.741602,60</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto 2</name>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>7.405334,43.724101,123</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto 3</name>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>7.364170,43.731224,355</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto 4</name>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>7.269372,43.708255,15</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto 5</name>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>7.218894,43.671843,6</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto 6</name>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>7.136907,43.647069,8</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto 7</name>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>6.955714,43.681829,390</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto 8</name>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>6.910048,43.640805,228</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto 9</name>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>6.817896,43.628224,106</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto 10</name>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>6.796736,43.596566,250</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto 11</name>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>6.718071,43.609754,210</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto 12</name>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>6.668559,43.583556,274</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto 13</name>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>6.530257,43.572735,305</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto 14</name>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>6.446560,43.602631,558</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto 15</name>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>6.391846,43.612994,547</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto 16</name>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>6.292817,43.593216,594</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto 17</name>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>6.171197,43.651239,500</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto 18</name>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>6.066972,43.645998,459</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto 19</name>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>6.032715,43.717855,524</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto 20</name>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>5.969880,43.737414,374</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto 21</name>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>5.966729,43.762037,444</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto 22</name>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>5.887834,43.758030,329</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto 23</name>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>5.984795,43.836133,539</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto 24</name>
+<styleUrl>#amarillo</styleUrl>
+<Point>
+<coordinates>5.846046,43.797369,325</coordinates>
+</Point>
+</Placemark>
+</Document>
+</kml>
